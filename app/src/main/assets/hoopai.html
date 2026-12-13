@@ -138,12 +138,12 @@ const skills=[
 { id:'Basketball IQ',icon:'🧠',desc:'Spacing, reads, decisions and understanding the game.',drills:[['Court Spacing','Understand where to move to create useful space.','Beginner','8 min'],['Pick & Roll Reads','Recognize basic options against common coverages.','Intermediate','12 min'],['Defensive Rotations','Read help positions and recover to open players.','Advanced','15 min']]}
 ];
 const coachInfo={
-'Stephen Curry':{number:'30',jersey:'#e4b83d',trim:'#2455a0',hair:'#33251e',beard:true,headband:false,skin:'#a96d4d',msg:'Let's work on your shooting touch and ball control.'},
+'Stephen Curry':{number:'30',jersey:'#e4b83d',trim:'#2455a0',hair:'#33251e',beard:true,headband:false,skin:'#a96d4d',msg:"Let's work on your shooting touch and ball control."},
 'Kobe Bryant':{number:'24',jersey:'#f2bd43',trim:'#6d3b85',hair:'#201a18',beard:true,headband:false,skin:'#875238',msg:'Stay focused on the details. Every rep has a purpose.'},
-'LeBron James':{number:'23',jersey:'#f0bd3d',trim:'#70408c',hair:'#241b18',beard:true,headband:true,skin:'#855039',msg:'Let's build a complete game, one skill at a time.'},
-'Michael Jordan':{number:'23',jersey:'#c83e45',trim:'#f0f0f0',hair:'#201b18',beard:false,headband:false,skin:'#8e593e',msg:'Compete with purpose. Let's sharpen your fundamentals.'},
-'Kevin Durant':{number:'35',jersey:'#e0bd43',trim:'#285b9b',hair:'#30231c',beard:true,headband:false,skin:'#986348',msg:'Let's make your scoring game more versatile.'},
-'Giannis Antetokounmpo':{number:'34',jersey:'#1c8b68',trim:'#f3f0e9',hair:'#241d18',beard:true,headband:false,skin:'#87553b',msg:'Let's work on your footwork, strength and finishing.'}
+'LeBron James':{number:'23',jersey:'#f0bd3d',trim:'#70408c',hair:'#241b18',beard:true,headband:true,skin:'#855039',msg:"Let's build a complete game, one skill at a time."},
+'Michael Jordan':{number:'23',jersey:'#c83e45',trim:'#f0f0f0',hair:'#201b18',beard:false,headband:false,skin:'#8e593e',msg:"Compete with purpose. Let's sharpen your fundamentals."},
+'Kevin Durant':{number:'35',jersey:'#e0bd43',trim:'#285b9b',hair:'#30231c',beard:true,headband:false,skin:'#986348',msg:"Let's make your scoring game more versatile."},
+'Giannis Antetokounmpo':{number:'34',jersey:'#1c8b68',trim:'#f3f0e9',hair:'#241d18',beard:true,headband:false,skin:'#87553b',msg:"Let's work on your footwork, strength and finishing."}
 };
 let player=load(),step=0,draft={},selectedZone=null,editing=false,activeSkill=null,chat=[];
 function load(){try{return JSON.parse(localStorage.getItem('hoopai_v1')||'null')}catch(e){return null}}
